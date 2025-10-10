@@ -4,25 +4,25 @@ const products = [
     id: 1,
     name: "Logo Studio 1",
     price: 150000,
-    image: "/assets/logos/logo1.png"
+    image: "assets/logos/logo1.png"
   },
   {
     id: 2,
     name: "Logo iCoffe",
     price: 200000,
-    image: "/assets/logos/logo2.png"
+    image: "assets/logos/logo2.png"
   },
   {
     id: 3,
     name: "Logo Sudio 2",
     price: 150000,
-    image: "/assets/logos/logo3.png"
+    image: "assets/logos/logo3.png"
   },
   {
     id: 4,
     name: "Logo Photography",
     price: 200000,
-    image: "/assets/logos/logo4.png"
+    image: "assets/logos/logo4.png"
   }
 ];
 
@@ -53,10 +53,10 @@ function buyLogo(productId) {
   if (!product) return;
 
   // QR code demo (ảnh tĩnh)
-  // 👉 bạn thay "/assets/qr-demo.png" bằng QR code thật (bank app tự tạo)
+  // 👉 bạn thay "assets/qr-demo.png" bằng QR code thật (bank app tự tạo)
   const qrHTML = `
     <p>Bạn đang mua: <strong>${product.name}</strong></p>
-    <img src="/assets/qr-demo.png" alt="QR Code">
+    <img src="assets/qr-demo.png" alt="QR Code">
     <p>Giá: ${product.price.toLocaleString("vi-VN")} ₫</p>
   `;
 
