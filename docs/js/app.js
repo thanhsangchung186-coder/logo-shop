@@ -1,34 +1,29 @@
-// Danh sách sản phẩm mẫu
-const basePath = "https://thanhsangchung186-coder.github.io/logo-shop"; // đường dẫn gốc repo
+// ====== Cấu hình đường dẫn gốc cho GitHub Pages ======
+const basePath = "https://thanhsangchung186-coder.github.io/logo-shop";
 
+// ====== Danh sách sản phẩm mẫu ======
 const products = [
   {
     id: 1,
     name: "Logo Studio 1",
-    price: 150000,
-    image: '${basePath}/assets/logos/logo1.png'
+    price: 1500000,
+    image: `${basePath}/assets/logos/logo1.png`
   },
   {
     id: 2,
     name: "Logo iCoffe",
-    price: 200000,
-    image: '${basePath}/assets/logos/logo2.png'
+    price: 2000000,
+    image: `${basePath}/assets/logos/logo2.png`
   },
   {
     id: 3,
-    name: "Logo Sudio 2",
-    price: 150000,
-    image: '${basePath}/assets/logos/logo3.png'
-  },
-  {
-    id: 4,
-    name: "Logo Photography",
-    price: 200000,
-    image: '${basePath}/assets/logos/logo4.png'
+    name: "Logo Studio 2",
+    price: 1500000,
+    image: `${basePath}/assets/logos/logo3.png`
   }
 ];
 
-// Render sản phẩm ra HTML
+// ====== Render sản phẩm ra HTML ======
 function renderProducts() {
   const container = document.getElementById("product-list");
   container.innerHTML = "";
@@ -48,17 +43,14 @@ function renderProducts() {
   });
 }
 
-// Mua logo → hiện QR code
+// ====== Mua logo → hiện QR code ======
 function buyLogo(productId) {
   const product = products.find(p => p.id === productId);
-
   if (!product) return;
 
-  // QR code demo (ảnh tĩnh)
-  // 👉 bạn thay '${basePath}/assets/qr-demo.png' bằng QR code thật (bank app tự tạo)
   const qrHTML = `
     <p>Bạn đang mua: <strong>${product.name}</strong></p>
-    <img src='${basePath}/assets/qr-demo.png' alt="QR Code">
+    <img src="${basePath}/assets/qr-demo.png" alt="QR Code">
     <p>Giá: ${product.price.toLocaleString("vi-VN")} ₫</p>
   `;
 
@@ -66,13 +58,14 @@ function buyLogo(productId) {
   document.getElementById("paymentModal").style.display = "flex";
 }
 
-// Đóng modal
+// ====== Đóng modal ======
 function closeModal() {
   document.getElementById("paymentModal").style.display = "none";
 }
 
-// Render sản phẩm khi load trang
+// ====== Render sản phẩm khi load trang ======
 document.addEventListener("DOMContentLoaded", renderProducts);
+
 
 
 
