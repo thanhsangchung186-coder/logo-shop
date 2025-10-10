@@ -6,20 +6,26 @@ const products = [
   {
     id: 1,
     name: "Logo Studio 1",
-    price: 1500000,
-    image: `${basePath}/assets/logos/logo1.png`
+    price: 150000,
+    image: `${basePath}/assets/logos/logo1.PNG`
   },
   {
     id: 2,
     name: "Logo iCoffe",
-    price: 2000000,
-    image: `${basePath}/assets/logos/logo2.png`
+    price: 200000,
+    image: `${basePath}/assets/logos/logo2.PNG`
   },
   {
     id: 3,
     name: "Logo Studio 2",
-    price: 1500000,
-    image: `${basePath}/assets/logos/logo3.png`
+    price: 150000,
+    image: `${basePath}/assets/logos/logo3.PNG`
+  },
+  {
+    id: 4,
+    name: "Logo Photography",
+    price: 20000,
+    image: `${basePath}/assets/logos/logo4.PNG`
   }
 ];
 
