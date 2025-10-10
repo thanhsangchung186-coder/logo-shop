@@ -1,0 +1,184 @@
+
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LogoShop - Bán logo chuyên nghiệp</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <style>
+    /* Reset nhẹ */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f8f9fa;
+      color: #333;
+    }
+
+    header {
+      background: #222;
+      color: white;
+      padding: 15px 0;
+    }
+    header h1 a {
+      text-decoration: none;
+      color: #fff;
+    }
+    nav a {
+      color: #ddd;
+      margin-left: 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      color: #fff;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #4facfe, #00f2fe);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px 0;
+    }
+
+    /* Grid sản phẩm */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+    .product-card img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .product-card h3 {
+      margin: 10px 0;
+      font-size: 1.1rem;
+    }
+    .product-card p {
+      font-weight: bold;
+      margin: 5px 0 15px;
+      color: #007bff;
+    }
+    .buy-btn {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .buy-btn:hover {
+      background: #0056b3;
+    }
+
+    /* Modal QR */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+    }
+    .modal-content {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      max-width: 400px;
+    }
+    .modal img {
+      max-width: 200px;
+    }
+    .close-btn {
+      margin-top: 15px;
+      background: #dc3545;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .close-btn:hover {
+      background: #a71d2a;
+    }
+
+    footer {
+      background: #222;
+      color: #bbb;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1><a href="/">LogoShop</a></h1>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Graphic Products Store</h2>
+    <p>Find Your Favorite Design</p>
+  </section>
+
+  <!-- Product Grid -->
+  <main class="container">
+    <section id="product-list" class="products-grid"></section>
+  </main>
+
+  <!-- Modal hiển thị QR code -->
+  <div id="paymentModal" class="modal">
+    <div class="modal-content">
+      <h3>Quét mã QR để thanh toán</h3>
+      <div id="qrCodeArea"></div>
+      <button class="close-btn" onclick="closeModal()">Đóng</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">© LogoShop — Lưu ý: Khách hàng vui lòng nhập kèm email của mình khi thanh toán</div>
+    <div class="container">© LogoShop — Liên hệ: +84 965 098 427 để yêu cầu các tuỳ chọn cá nhân hoá</div>
+    <div class="container">© LogoShop — Email: thanhsangcung186@gmail.com</div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
